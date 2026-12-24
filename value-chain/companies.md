@@ -241,6 +241,7 @@ Generated from `value-chain/data.js`. Do not hand-edit; run `node scripts/render
 | RF-DETR | Python package for transformer-based object detection and instance segmentation, with fine-tuning and model export tools; Plus components are separately licensed. | open-source | [roboflow/rf-detr](https://github.com/roboflow/rf-detr) | - |
 | Fish Speech | Text-to-speech models and inference tools for multilingual voice cloning, speaker control, and streamed audio, with model-specific license restrictions. | open-weight | [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | - |
 | Next-Concept Modeling | Research framework for coarse-to-fine text generation using hierarchical discrete codes and parallel prediction within each level. | research | [HazyResearch/ncm](https://github.com/HazyResearch/ncm) | - |
+| Google GNM | Parametric 3D human shape models and a prediction pipeline that fits 3D head meshes from RGB images or monocular video. | open-source | [google/gnm](https://github.com/google/gnm) | - |
 | SambaNova | Custom dataflow AI chips and cloud inference | proprietary | [sambanova.ai](https://sambanova.ai) | - |
 | Apple MLX | ML framework optimized for Apple Silicon | open-source | [ml-explore/mlx](https://github.com/ml-explore/mlx) | - |
 | Apple Core AI Models | Model export recipes, Python primitives, and Swift runtime utilities for on-device AI | open-source | [apple/coreai-models](https://github.com/apple/coreai-models) | - |
