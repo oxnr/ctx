@@ -695,6 +695,9 @@ window.VC_DATA = {
     // -- Bookmark Intelligence Promotions --
     { id: "auto-ontology", name: "Auto-Ontology", desc: "Builds an ontology from database metadata to map business terms, SQL measures and table relationships, with human review and agent access through MCP and REST.", type: "open-source", url: "https://github.com/NVIDIA/auto-ontology", github: "https://github.com/NVIDIA/auto-ontology", directLayers: ["context"], indirectLayers: ["integrations"], yc: null, subcategories: ["context-management","retrieval-search","human-oversight"] },
 
+    // -- Bookmark Intelligence Promotions --
+    { id: "google-gnm", name: "Google GNM", desc: "Parametric 3D human shape models and a prediction pipeline that fits 3D head meshes from RGB images or monocular video.", type: "open-source", url: "https://github.com/google/GNM", github: "https://github.com/google/gnm", directLayers: ["inference"], indirectLayers: [], yc: null, subcategories: ["multimodal"] },
+
     // ── L10 Eval & Safety ──
     { id: "braintrust", name: "Braintrust", desc: "Eval framework with logging and datasets", type: "managed", url: "https://www.braintrust.dev", github: null, directLayers: ["eval"], indirectLayers: [], yc: "S23", subcategories: ["evaluation"]},
     { id: "langfuse", name: "Langfuse", desc: "Open-source LLM observability and tracing", type: "open-source", url: "https://www.langfuse.com", github: "https://github.com/langfuse/langfuse", directLayers: ["eval"], indirectLayers: [], yc: null, subcategories: ["observability"]},
